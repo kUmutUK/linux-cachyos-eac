@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "extracted_from": {
+    "repository": "https://github.com/kUmutUK/nixos-hyprland-vfio",
+    "commit": "6f653db733c3d5ee498b287e6f402ce8f2f38489",
+    "files": [
+      "nixos/flake.nix",
+      "nixos/flake.lock",
+      "docs/EAC-RT-BORE-LTO.md",
+      "nixos/easyanticheat-eos-module.nix",
+      "nixos/easyanticheat-eos-package.nix"
+    ]
+  },
+  "cachyos_kernel_source": {
+    "flake_ref": "github:xddxdd/nix-cachyos-kernel/release",
+    "locked_revision": "578f740f7a010b16e39d9d65ee238b027a17df41",
+    "nar_hash": "sha256-9g4RHYpSFoUvbZpYFAPHGZjhkjk67ScandYE+58MiNQ="
+  },
+  "cachyos_eac_artifacts": {
+    "linux_cachyos_eac_version": "7.3.7-2",
+    "linux_cachyos_eac_sha256_sri": "sha256-F0tSYYjsobYz0JxiVoXHLpS7inQElZCSAFJGyK2CUT8=",
+    "linux_cachyos_eac_headers_version": "7.3.7-2",
+    "linux_cachyos_eac_headers_sha256_sri": "sha256-KTaJTo9D6PPK6Am0BeDYnh1IfO2i34+rwHSuJUw6U4I=",
+    "systemd_boot_cachyos_signed_version": "262.2_1-1",
+    "cachyos_eac_signing_key_package_version": "1-2",
+    "cachyos_package_signing_fingerprint": "882DCFE48E2051D48E2562ABF3B607488DB35A47",
+    "archive_base_url": "https://archive.cachyos.org/archive/cachyos/"
+  },
+  "epic_eac_linux_v2_service": {
+    "package_version": "0-unstable-2026-12-03",
+    "source_url": "https://modules-cdn.eac-prod.on.epicgames.com/service/linux_x64/easyanticheat_eos_setup",
+    "sha256_sri": "sha256-98oWSxibiBl+2KcEG65UMQ9R2FntJoU8g3A+G+jUWAw=",
+    "license": "unfree"
+  },
+  "note": "Pins identify vendor artifacts; vendor binaries, certificates and private signing keys are not stored in this repository."
+}
